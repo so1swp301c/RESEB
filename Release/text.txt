@@ -1,0 +1,5 @@
+WMI: All checks passed.
+Started WMI.
+WMI: Process 18580 (SafeExamBrowser.Service.exe): Inject result = CD340000
+WMI: Process 21816 (SafeExamBrowser.exe): Inject result = CD340000
+WMI: Process 19156 (SafeExamBrowser.Client.exe): Inject result = CD340000
